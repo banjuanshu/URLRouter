@@ -1,0 +1,21 @@
+# macOS and Xcode local state
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.xcarchive
+*.app/
+*.dSYM/
+*.dSYM.zip
+
+# Local design drafts, App Store review materials, and application backups
+/Design/
+
+# Local credentials and signing files
+.env
+.env.*
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile
